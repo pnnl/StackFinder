@@ -15,7 +15,7 @@ contextlib2==0.6.0
 cryptography==3.0
 distlib==0.3.0
 distro==1.4.0
-docutils==0.15.2
+docutils==0.23.1
 Flask==1.1.2
 Flask-Session==0.3.2
 html5lib==1.0.1
